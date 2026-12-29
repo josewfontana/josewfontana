@@ -10,7 +10,7 @@ I build and evolve product-focused web applications with an emphasis on maintain
 
 I work across the application lifecycle, from technical discovery and architecture to implementation and continuous evolution. My strongest experience is in TypeScript, Vue and Nuxt, design systems, integrations, APIs, and developer experience.
 
-I practice AI-augmented engineering with human review. Models help with drafting, exploration, and repetitive work; design tokens, tests, and a pull request still decide what ships. I use Python with FastAPI in production at work and in my own projects.
+I practice AI-augmented engineering with human review. Models help with drafting, exploration, and repetitive work; design tokens, tests, and a pull request still decide what ships. I use Python with Django in production at work and FastAPI in my own projects.
 
 I also apply a product mindset to software engineering: understand the problem, reduce complexity, choose sustainable solutions, and deliver value with quality.
 
@@ -19,7 +19,7 @@ I also apply a product mindset to software engineering: understand the problem, 
 | Area | Technologies |
 | --- | --- |
 | Frontend | TypeScript, Vue 3, Nuxt 4, Tailwind CSS |
-| Backend | Node.js, Python (FastAPI), PHP/Laravel, PostgreSQL, REST APIs |
+| Backend | Node.js, Python (Django, FastAPI), PHP/Laravel, PostgreSQL, REST APIs |
 | Design systems | Design tokens, Storybook, VitePress catalogs, WCAG accessibility |
 | Testing | Vitest, Playwright |
 | AI | LLM integrations with provider fallback, tool calling, Whisper, AI-assisted workflows with human review |
@@ -85,7 +85,7 @@ FastAPI · SQLite · TypeScript · Vite · Remotion
 
 Sou Senior Frontend & Product Engineer, com atuação em Vue 3, Nuxt, TypeScript, design systems e produtos com IA. Construo e evoluo aplicações web com foco em qualidade técnica, manutenção, performance e acessibilidade.
 
-Trabalho com Node.js, Python (FastAPI, em produção no trabalho e em projetos próprios), PHP/Laravel, PostgreSQL e APIs REST. Uso IA no fluxo de engenharia com revisão humana: design systems, testes e code review continuam sendo a fonte da verdade. Meu diferencial é conectar decisões técnicas ao contexto do produto: entender o problema, reduzir complexidade e entregar soluções claras e sustentáveis.
+Trabalho com Node.js, Python (Django em produção no trabalho e FastAPI em projetos próprios), PHP/Laravel, PostgreSQL e APIs REST. Uso IA no fluxo de engenharia com revisão humana: design systems, testes e code review continuam sendo a fonte da verdade. Meu diferencial é conectar decisões técnicas ao contexto do produto: entender o problema, reduzir complexidade e entregar soluções claras e sustentáveis.
 
 - [Portfólio](https://jfdev.com.br)
 - [LinkedIn](https://www.linkedin.com/in/josewfontana/)
