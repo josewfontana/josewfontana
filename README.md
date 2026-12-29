@@ -4,7 +4,7 @@
 
 I build and evolve product-focused web applications with an emphasis on maintainability, performance, accessibility, and clear technical decisions.
 
-[Portfolio](https://jfdev.com.br) · [LinkedIn](https://www.linkedin.com/in/josewfontana/) · [Email](mailto:contato@jfdev.com.br)
+[Portfolio](https://jfdev.com.br) · [LinkedIn](https://www.linkedin.com/in/josewfontana/) · [Email](mailto:josewfontana@gmail.com)
 
 ## About
 
@@ -53,4 +53,4 @@ Atuo também com React Native, Node.js, PHP e APIs REST. Meu diferencial é cone
 
 - [Portfólio](https://jfdev.com.br)
 - [LinkedIn](https://www.linkedin.com/in/josewfontana/)
-- [Contato](mailto:contato@jfdev.com.br)
+- [Contato](mailto:josewfontana@gmail.com)
